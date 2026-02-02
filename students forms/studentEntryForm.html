@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Form</title>
+    <link rel="stylesheet" href="studentList.css">
+</head>
+<body style="background-color: #0F172A; height: 800px;">
+    <div class="main-container">
+    <div>
+        <h3 class="h3">student portal</h3>
+        <button class="stu-por-btn1">ADD STUDENT</button>
+        <button class="stu-por-btn2">STUDENT LIST</button>
+    </div>
+    
+    <div class="entryform-container">
+        <h3>Student entry form</h3>
+        <h5 class="h5">fill in the details to regiter a new student</h5>
+        <label for="name">NAME<span class="required">*</span></label><br>
+        <input class="input" type="text" placeholder="Enter student name"/><br>
+        <label for="email">EMAIL<span class="required">*</span></label><br>
+        <input class="input" type="email" placeholder="student@gmail.com"/><br>
+        <label for="course">COURSE<span class="required">*</span></label><br>
+        <select class="input">
+            <option value="">Computer Science</option>
+            <option value="">Enginerring</option>
+            <option value="">business Administration</option>
+            <option value="">Mathemetics</option>
+            <option value="">Literature</option>
+        </select><br>
+        <label for="date of birth">DATE OF BIRTH<span class="required">*</span></label><br>
+        <input class="input" type="date"/><br>
+       </div>
+       <div>
+        <label for="GENDER">GENDER<span class="required">*</span></label><br>
+        <label><br>
+          <input  type="radio"  value="male"/>Male
+        </label>
+        <label>
+        <input  type="radio"  value="female"/>Female</label><br>
+       </div>
+        <button class="btn">ADD STUDENT</button>
+        <button class="btn">CLEAR FORM</button> 
+      
+
+        <div class="sys-container">
+        <div class="sys-c-1">
+          <h2>Systerm Online</h2>
+          <p style="color: #64748B;">Ready to accept student data</p>
+        </div>
+
+        <div class="sub-sys-container">
+            <div class="sys-c-2">
+            <h3>TOTAL STUDENTS</h3>
+            <h1>874</h1>
+            <h6 style="color: #10B981;">12% this month</h6>
+        </div>
+
+        <div class="sys-c-3">
+            <h3>ACTIVE COURSES</h3>
+            <h1>24</h1>
+            <h6 style="color: #06B6D4;">6 departments</h6>
+        </div>
+        </div>
+       
+
+    </div>
+
+</body>
+</html>
